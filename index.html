@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Untuk Amalia 💌</title>
+<meta name="theme-color" content="#240b2b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<main>
+
+  <section id="gate" class="scene active">
+    <h1>Sayanggg, mau lihat sesuatu?</h1>
+    <p class="sub">Ada yang Hafizz siapin khusus buat Amalia.</p>
+    <div class="row">
+      <button id="yes" class="btn">Mau 💗</button>
+      <button id="no" class="btn ghost">Tidak</button>
+    </div>
+  </section>
+
+  <section id="time" class="scene">
+    <h2>Sayanggg, sudah segini lama ya</h2>
+    <p class="sub">Sejak <span id="since"></span>, Hafizz jalan bareng sayang.</p>
+    <div class="count" role="timer" aria-live="off">
+      <div><b id="d">0</b><span>hari</span></div>
+      <div><b id="h">0</b><span>jam</span></div>
+      <div><b id="m">0</b><span>menit</span></div>
+      <div><b id="s">0</b><span>detik</span></div>
+    </div>
+    <p class="sub">Dan Hafizz nggak pernah merasa bosan sedetik pun.</p>
+    <button class="btn" data-go="reasons">Lanjut, sayang</button>
+  </section>
+
+  <section id="reasons" class="scene">
+    <h2>Alasan Hafizz sayang sama sayang</h2>
+    <p class="sub">Ketuk kartunya satu-satu ya.</p>
+    <div class="cards" id="cards"></div>
+    <button id="toLetter" class="btn" data-go="letter" hidden>Ada satu lagi, sayang</button>
+  </section>
+
+  <section id="letter" class="scene">
+    <h2>Buat sayang</h2>
+    <div id="text" class="letter" tabindex="0" aria-label="Surat dari Hafizz"></div>
+    <div class="row" style="margin-top:20px">
+      <button id="replay" class="btn ghost">Baca lagi</button>
+    </div>
+  </section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
