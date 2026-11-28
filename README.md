@@ -5,7 +5,7 @@ Dimulai sejak **10 November 2025**.
 
 ## 🔗 Live demo
 
-**https://foraliayangg.github.io/for-amalia/**
+**https://muhzarx.github.io/for-amalia/**
 
 Bisa langsung dibuka di HP maupun laptop. Tidak perlu install apa-apa.
 
@@ -18,19 +18,19 @@ Bisa langsung dibuka di HP maupun laptop. Tidak perlu install apa-apa.
 
 ## Cara deploy ke GitHub Pages
 
+Repo: https://github.com/Muhzarx/for-amalia
+
 ```bash
 git init
 git add .
 git commit -m "Untuk Amalia"
 git branch -M main
-git remote add origin https://github.com/foraliayangg/for-amalia.git
+git remote add origin https://github.com/Muhzarx/for-amalia.git
 git push -u origin main
 ```
 
 Lalu di GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` → Save**.
 Tunggu 1-2 menit, link live demo di atas langsung aktif.
-
-> Nama repo harus `for-amalia` supaya link di atas sesuai. Kalau pakai nama lain, ganti link live demo ini.
 
 ## Mau ubah isi?
 
