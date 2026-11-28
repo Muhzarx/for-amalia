@@ -1,6 +1,6 @@
-# 💌 Untuk Amalia
+# 💌 Untuk aliaa
 
-Halaman kecil dari Hafizz buat sayang tercinta, **Amalia Lutfiana Dewi**.
+Halaman kecil dari hafizz buat sayang tercinta, **Amalia Lutfiana Dewi**.
 Dimulai sejak **10 November 2025**.
 
 ## 🔗 Live demo
